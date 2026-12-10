@@ -1,0 +1,7 @@
+
+device,failed_attempts,unknown_device,unusual_port
+Laptop,1,No,No
+Mobile,2,No,No
+Computer,7,Yes,No
+Tablet,0,No,No
+Server,6,No,Yes
